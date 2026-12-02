@@ -1,0 +1,863 @@
+{
+  "name": "Austria",
+  "slug": "austria",
+  "iso2": "AT",
+  "accent": "#ED2939",
+  "capital": "Vienna",
+  "officialName": "Republic of Austria",
+  "tagline": "Vienna files of the Stocker government: ID Austria, the e-card, and the labour-health ministry",
+  "population": "~9.1 million (2025 estimate)",
+  "departmentsOnline": 13,
+  "languages": [
+    "German"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "The e-card and ID Austria are the documents residents actually use",
+    "Health is inside the labour, social affairs, health, care, and consumer protection ministry",
+    "The nine Bundesländer are the map"
+  ],
+  "priorityServices": [
+    "federal-ministry-of-labour-social-affairs-health-care-and-consumer-protection",
+    "federal-ministry-of-education",
+    "federal-ministry-of-finance",
+    "federal-ministry-of-the-interior",
+    "federal-ministry-for-european-and-international-affairs",
+    "federal-ministry-for-economy-energy-and-tourism"
+  ],
+  "nationalFocus": "Stocker cabinet in Vienna: ID Austria, the e-card, and the combined labour-health ministry.",
+  "geo": {
+    "levels": [
+      "Land",
+      "District",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Vienna",
+        "districts": [
+          {
+            "name": "Innere Stadt",
+            "areas": [
+              "Innere Stadt",
+              "Leopoldstadt"
+            ]
+          },
+          {
+            "name": "Leopoldstadt",
+            "areas": [
+              "Leopoldstadt",
+              "Innere Stadt"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lower Austria",
+        "districts": [
+          {
+            "name": "St. Pölten",
+            "areas": [
+              "St. Pölten",
+              "Baden"
+            ]
+          },
+          {
+            "name": "Baden",
+            "areas": [
+              "Baden",
+              "St. Pölten"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Upper Austria",
+        "districts": [
+          {
+            "name": "Linz",
+            "areas": [
+              "Linz",
+              "Wels"
+            ]
+          },
+          {
+            "name": "Wels",
+            "areas": [
+              "Wels",
+              "Linz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Styria",
+        "districts": [
+          {
+            "name": "Graz",
+            "areas": [
+              "Graz",
+              "Leoben"
+            ]
+          },
+          {
+            "name": "Leoben",
+            "areas": [
+              "Leoben",
+              "Graz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tyrol",
+        "districts": [
+          {
+            "name": "Innsbruck",
+            "areas": [
+              "Innsbruck",
+              "Kitzbühel"
+            ]
+          },
+          {
+            "name": "Kitzbühel",
+            "areas": [
+              "Kitzbühel",
+              "Innsbruck"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Carinthia",
+        "districts": [
+          {
+            "name": "Klagenfurt",
+            "areas": [
+              "Klagenfurt",
+              "Villach"
+            ]
+          },
+          {
+            "name": "Villach",
+            "areas": [
+              "Villach",
+              "Klagenfurt"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Salzburg",
+        "districts": [
+          {
+            "name": "Salzburg",
+            "areas": [
+              "Salzburg",
+              "Zell am See"
+            ]
+          },
+          {
+            "name": "Zell am See",
+            "areas": [
+              "Zell am See",
+              "Salzburg"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vorarlberg",
+        "districts": [
+          {
+            "name": "Bregenz",
+            "areas": [
+              "Bregenz",
+              "Feldkirch"
+            ]
+          },
+          {
+            "name": "Feldkirch",
+            "areas": [
+              "Feldkirch",
+              "Bregenz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Burgenland",
+        "districts": [
+          {
+            "name": "Eisenstadt",
+            "areas": [
+              "Eisenstadt",
+              "Oberwart"
+            ]
+          },
+          {
+            "name": "Oberwart",
+            "areas": [
+              "Oberwart",
+              "Eisenstadt"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic. The president is head of state and the chancellor leads the federal government, which needs the National Council's confidence.",
+  "executive": "Verified 2 December 2026: President Alexander Van der Bellen; Chancellor Christian Stocker. Health sits inside the Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection. Education is its own minister.",
+  "repoDescription": "Austria portal for Chancellor Christian Stocker's cabinet: ID Austria, the e-card, and the labour-health ministry in Vienna. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stocker_government",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "federal-ministry-of-labour-social-affairs-health-care-and-consumer-protection",
+      "name": "Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection",
+      "description": "Health, care, and consumer protection share this ministry with labour and social affairs. The e-card is the health insurance card residents present.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "e-card replacement",
+          "description": "e-card replacement is filed with Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection. Health, care, and consumer protection share this ministry with labour and social affairs. The e-card is the health insurance card residents present."
+        },
+        {
+          "name": "Sickness-insurance query",
+          "description": "Sickness-insurance query is filed with Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection. Health, care, and consumer protection share this ministry with labour and social affairs. The e-card is the health insurance card residents present."
+        },
+        {
+          "name": "Care allowance file",
+          "description": "Care allowance file is filed with Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection. Health, care, and consumer protection share this ministry with labour and social affairs. The e-card is the health insurance card residents present."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the e-card replacement file, so Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection sends the applicant back.",
+        "Sickness-insurance query slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Care allowance file was issued without the stamp Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection will not open a e-card replacement file from a phone photo alone.",
+        "Keep the stamped receipt for Sickness-insurance query with the ID Austria or passport until Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File e-card replacement",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for e-card replacement",
+              "body": "Health, care, and consumer protection share this ministry with labour and social affairs. The e-card is the health insurance card residents present. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the e-card replacement form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the e-card replacement receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "federal-ministry-of-education",
+      "name": "Federal Ministry of Education",
+      "description": "Education is its own federal minister, covering schools. Universities sit closer to the science minister, but school files start here.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Federal Ministry of Education. Education is its own federal minister, covering schools. Universities sit closer to the science minister, but school files start here."
+        },
+        {
+          "name": "Matura certificate",
+          "description": "Matura certificate is filed with Federal Ministry of Education. Education is its own federal minister, covering schools. Universities sit closer to the science minister, but school files start here."
+        },
+        {
+          "name": "Teacher service note",
+          "description": "Teacher service note is filed with Federal Ministry of Education. Education is its own federal minister, covering schools. Universities sit closer to the science minister, but school files start here."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the School enrolment file, so Federal Ministry of Education sends the applicant back.",
+        "Matura certificate slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher service note was issued without the stamp Federal Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of Education will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Matura certificate with the ID Austria or passport until Federal Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Education is its own federal minister, covering schools. Universities sit closer to the science minister, but school files start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "federal-ministry-of-finance",
+      "name": "Federal Ministry of Finance",
+      "description": "Finance collects federal tax. ID Austria is often how a resident signs the return.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Income tax assessment",
+          "description": "Income tax assessment is filed with Federal Ministry of Finance. Finance collects federal tax. ID Austria is often how a resident signs the return."
+        },
+        {
+          "name": "Tax number",
+          "description": "Tax number is filed with Federal Ministry of Finance. Finance collects federal tax. ID Austria is often how a resident signs the return."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Federal Ministry of Finance. Finance collects federal tax. ID Austria is often how a resident signs the return."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Income tax assessment file, so Federal Ministry of Finance sends the applicant back.",
+        "Tax number slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs declaration was issued without the stamp Federal Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of Finance will not open a Income tax assessment file from a phone photo alone.",
+        "Keep the stamped receipt for Tax number with the ID Austria or passport until Federal Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Income tax assessment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Income tax assessment",
+              "body": "Finance collects federal tax. ID Austria is often how a resident signs the return. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Income tax assessment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Income tax assessment receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-of-the-interior",
+      "name": "Federal Ministry of the Interior",
+      "description": "The interior ministry issues passports, residence titles, and ID Austria registration support with the local authorities.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Federal Ministry of the Interior. The interior ministry issues passports, residence titles, and ID Austria registration support with the local authorities."
+        },
+        {
+          "name": "Residence title",
+          "description": "Residence title is filed with Federal Ministry of the Interior. The interior ministry issues passports, residence titles, and ID Austria registration support with the local authorities."
+        },
+        {
+          "name": "ID Austria registration",
+          "description": "ID Austria registration is filed with Federal Ministry of the Interior. The interior ministry issues passports, residence titles, and ID Austria registration support with the local authorities."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Passport application file, so Federal Ministry of the Interior sends the applicant back.",
+        "Residence title slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for ID Austria registration was issued without the stamp Federal Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of the Interior will not open a Passport application file from a phone photo alone.",
+        "Keep the stamped receipt for Residence title with the ID Austria or passport until Federal Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Passport application",
+              "body": "The interior ministry issues passports, residence titles, and ID Austria registration support with the local authorities. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Passport application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Passport application receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-for-european-and-international-affairs",
+      "name": "Federal Ministry for European and International Affairs",
+      "description": "European and international affairs handle consular help for Austrians abroad and the EU file.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Federal Ministry for European and International Affairs. European and international affairs handle consular help for Austrians abroad and the EU file."
+        },
+        {
+          "name": "Apostille guidance",
+          "description": "Apostille guidance is filed with Federal Ministry for European and International Affairs. European and international affairs handle consular help for Austrians abroad and the EU file."
+        },
+        {
+          "name": "EU enquiry",
+          "description": "EU enquiry is filed with Federal Ministry for European and International Affairs. European and international affairs handle consular help for Austrians abroad and the EU file."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Consular registration file, so Federal Ministry for European and International Affairs sends the applicant back.",
+        "Apostille guidance slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for EU enquiry was issued without the stamp Federal Ministry for European and International Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry for European and International Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Apostille guidance with the ID Austria or passport until Federal Ministry for European and International Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "European and international affairs handle consular help for Austrians abroad and the EU file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-for-economy-energy-and-tourism",
+      "name": "Federal Ministry for Economy, Energy and Tourism",
+      "description": "Economy, energy, and tourism are one minister, covering business licences and energy regulation.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Business licence",
+          "description": "Business licence is filed with Federal Ministry for Economy, Energy and Tourism. Economy, energy, and tourism are one minister, covering business licences and energy regulation."
+        },
+        {
+          "name": "Energy contract query",
+          "description": "Energy contract query is filed with Federal Ministry for Economy, Energy and Tourism. Economy, energy, and tourism are one minister, covering business licences and energy regulation."
+        },
+        {
+          "name": "Tourism classification",
+          "description": "Tourism classification is filed with Federal Ministry for Economy, Energy and Tourism. Economy, energy, and tourism are one minister, covering business licences and energy regulation."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Business licence file, so Federal Ministry for Economy, Energy and Tourism sends the applicant back.",
+        "Energy contract query slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tourism classification was issued without the stamp Federal Ministry for Economy, Energy and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry for Economy, Energy and Tourism will not open a Business licence file from a phone photo alone.",
+        "Keep the stamped receipt for Energy contract query with the ID Austria or passport until Federal Ministry for Economy, Energy and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business licence",
+              "body": "Economy, energy, and tourism are one minister, covering business licences and energy regulation. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Business licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business licence receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-of-agriculture-forestry-climate-and-environmental-protection-re",
+      "name": "Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water",
+      "description": "This long title is one real minister: agriculture, forestry, climate, environment, regions, and water.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Farm register",
+          "description": "Farm register is filed with Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water. This long title is one real minister: agriculture, forestry, climate, environment, regions, and water."
+        },
+        {
+          "name": "Water right",
+          "description": "Water right is filed with Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water. This long title is one real minister: agriculture, forestry, climate, environment, regions, and water."
+        },
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water. This long title is one real minister: agriculture, forestry, climate, environment, regions, and water."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Farm register file, so Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water sends the applicant back.",
+        "Water right slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Environmental permit was issued without the stamp Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water will not open a Farm register file from a phone photo alone.",
+        "Keep the stamped receipt for Water right with the ID Austria or passport until Federal Ministry of Agriculture, Forestry, Climate and Environmental Protection, Regions and Water marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm register",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farm register",
+              "body": "This long title is one real minister: agriculture, forestry, climate, environment, regions, and water. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Farm register form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farm register receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-for-innovation-mobility-and-infrastructure",
+      "name": "Federal Ministry for Innovation, Mobility and Infrastructure",
+      "description": "Innovation, mobility, and infrastructure cover railways, roads, and digital infrastructure.",
+      "icon": "Train",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "KlimaTicket query",
+          "description": "KlimaTicket query is filed with Federal Ministry for Innovation, Mobility and Infrastructure. Innovation, mobility, and infrastructure cover railways, roads, and digital infrastructure."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Federal Ministry for Innovation, Mobility and Infrastructure. Innovation, mobility, and infrastructure cover railways, roads, and digital infrastructure."
+        },
+        {
+          "name": "Rail infrastructure complaint",
+          "description": "Rail infrastructure complaint is filed with Federal Ministry for Innovation, Mobility and Infrastructure. Innovation, mobility, and infrastructure cover railways, roads, and digital infrastructure."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the KlimaTicket query file, so Federal Ministry for Innovation, Mobility and Infrastructure sends the applicant back.",
+        "Driving licence slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rail infrastructure complaint was issued without the stamp Federal Ministry for Innovation, Mobility and Infrastructure requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry for Innovation, Mobility and Infrastructure will not open a KlimaTicket query file from a phone photo alone.",
+        "Keep the stamped receipt for Driving licence with the ID Austria or passport until Federal Ministry for Innovation, Mobility and Infrastructure marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File KlimaTicket query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for KlimaTicket query",
+              "body": "Innovation, mobility, and infrastructure cover railways, roads, and digital infrastructure. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the KlimaTicket query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the KlimaTicket query receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-for-women-science-and-research",
+      "name": "Federal Ministry for Women, Science and Research",
+      "description": "Women, science, and research are one minister, including universities and research funds.",
+      "icon": "University",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "University admission",
+          "description": "University admission is filed with Federal Ministry for Women, Science and Research. Women, science, and research are one minister, including universities and research funds."
+        },
+        {
+          "name": "Research grant file",
+          "description": "Research grant file is filed with Federal Ministry for Women, Science and Research. Women, science, and research are one minister, including universities and research funds."
+        },
+        {
+          "name": "Equal-treatment complaint",
+          "description": "Equal-treatment complaint is filed with Federal Ministry for Women, Science and Research. Women, science, and research are one minister, including universities and research funds."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the University admission file, so Federal Ministry for Women, Science and Research sends the applicant back.",
+        "Research grant file slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Equal-treatment complaint was issued without the stamp Federal Ministry for Women, Science and Research requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry for Women, Science and Research will not open a University admission file from a phone photo alone.",
+        "Keep the stamped receipt for Research grant file with the ID Austria or passport until Federal Ministry for Women, Science and Research marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University admission",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for University admission",
+              "body": "Women, science, and research are one minister, including universities and research funds. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the University admission form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the University admission receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-for-europe-integration-and-family",
+      "name": "Federal Ministry for Europe, Integration and Family",
+      "description": "Europe, integration, and family cover family allowances and integration courses. It is separate from foreign affairs.",
+      "icon": "Users",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Family allowance",
+          "description": "Family allowance is filed with Federal Ministry for Europe, Integration and Family. Europe, integration, and family cover family allowances and integration courses. It is separate from foreign affairs."
+        },
+        {
+          "name": "Integration course",
+          "description": "Integration course is filed with Federal Ministry for Europe, Integration and Family. Europe, integration, and family cover family allowances and integration courses. It is separate from foreign affairs."
+        },
+        {
+          "name": "Childcare subsidy query",
+          "description": "Childcare subsidy query is filed with Federal Ministry for Europe, Integration and Family. Europe, integration, and family cover family allowances and integration courses. It is separate from foreign affairs."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Family allowance file, so Federal Ministry for Europe, Integration and Family sends the applicant back.",
+        "Integration course slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Childcare subsidy query was issued without the stamp Federal Ministry for Europe, Integration and Family requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry for Europe, Integration and Family will not open a Family allowance file from a phone photo alone.",
+        "Keep the stamped receipt for Integration course with the ID Austria or passport until Federal Ministry for Europe, Integration and Family marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Family allowance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Family allowance",
+              "body": "Europe, integration, and family cover family allowances and integration courses. It is separate from foreign affairs. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Family allowance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Family allowance receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-of-justice",
+      "name": "Federal Ministry of Justice",
+      "description": "Justice issues criminal-record certificates and runs the courts' administrative side.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record certificate",
+          "description": "Criminal record certificate is filed with Federal Ministry of Justice. Justice issues criminal-record certificates and runs the courts' administrative side."
+        },
+        {
+          "name": "Court document copy",
+          "description": "Court document copy is filed with Federal Ministry of Justice. Justice issues criminal-record certificates and runs the courts' administrative side."
+        },
+        {
+          "name": "Insolvency query",
+          "description": "Insolvency query is filed with Federal Ministry of Justice. Justice issues criminal-record certificates and runs the courts' administrative side."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Criminal record certificate file, so Federal Ministry of Justice sends the applicant back.",
+        "Court document copy slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Insolvency query was issued without the stamp Federal Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of Justice will not open a Criminal record certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Court document copy with the ID Austria or passport until Federal Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record certificate",
+              "body": "Justice issues criminal-record certificates and runs the courts' administrative side. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Criminal record certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record certificate receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-of-defence",
+      "name": "Federal Ministry of Defence",
+      "description": "Defence handles military service papers. Austria's neutrality is why this ministry stays a conscription and armed-forces desk.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Federal Ministry of Defence. Defence handles military service papers. Austria's neutrality is why this ministry stays a conscription and armed-forces desk."
+        },
+        {
+          "name": "Militia record",
+          "description": "Militia record is filed with Federal Ministry of Defence. Defence handles military service papers. Austria's neutrality is why this ministry stays a conscription and armed-forces desk."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Federal Ministry of Defence. Defence handles military service papers. Austria's neutrality is why this ministry stays a conscription and armed-forces desk."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Military service certificate file, so Federal Ministry of Defence sends the applicant back.",
+        "Militia record slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Defence clearance was issued without the stamp Federal Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry of Defence will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Militia record with the ID Austria or passport until Federal Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "Defence handles military service papers. Austria's neutrality is why this ministry stays a conscription and armed-forces desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "federal-ministry-for-housing-arts-culture-media-and-sport",
+      "name": "Federal Ministry for Housing, Arts, Culture, Media and Sport",
+      "description": "The vice-chancellor's bundle covers housing, arts, culture, media, and sport. It is one portfolio in the Stocker cabinet.",
+      "icon": "Home",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Housing subsidy",
+          "description": "Housing subsidy is filed with Federal Ministry for Housing, Arts, Culture, Media and Sport. The vice-chancellor's bundle covers housing, arts, culture, media, and sport. It is one portfolio in the Stocker cabinet."
+        },
+        {
+          "name": "Arts grant",
+          "description": "Arts grant is filed with Federal Ministry for Housing, Arts, Culture, Media and Sport. The vice-chancellor's bundle covers housing, arts, culture, media, and sport. It is one portfolio in the Stocker cabinet."
+        },
+        {
+          "name": "Broadcast licence query",
+          "description": "Broadcast licence query is filed with Federal Ministry for Housing, Arts, Culture, Media and Sport. The vice-chancellor's bundle covers housing, arts, culture, media, and sport. It is one portfolio in the Stocker cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The ID Austria or passport spelling does not match the Housing subsidy file, so Federal Ministry for Housing, Arts, Culture, Media and Sport sends the applicant back.",
+        "Arts grant slots in Vienna fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Broadcast licence query was issued without the stamp Federal Ministry for Housing, Arts, Culture, Media and Sport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original ID Austria or passport. Federal Ministry for Housing, Arts, Culture, Media and Sport will not open a Housing subsidy file from a phone photo alone.",
+        "Keep the stamped receipt for Arts grant with the ID Austria or passport until Federal Ministry for Housing, Arts, Culture, Media and Sport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing subsidy",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing subsidy",
+              "body": "The vice-chancellor's bundle covers housing, arts, culture, media, and sport. It is one portfolio in the Stocker cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the ID Austria or passport to the form",
+              "body": "The name and number on the ID Austria or passport must match the Housing subsidy form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing subsidy receipt before you leave Vienna. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
